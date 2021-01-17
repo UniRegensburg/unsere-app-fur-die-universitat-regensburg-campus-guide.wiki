@@ -38,5 +38,4 @@ Now routes also show the current user position at the beginning, which improves 
 * Reviews für einen Pull Request sollten (sofern möglich) spätestens 48h nach Stellen des Request abgeschlossen werden, um eine zügige Arbeitsweise zu ermöglichen. Sollte das nicht möglich sein, wird kurzfristig eine anderes Teammitglied als Reviewer zugeteilt.
 * Beim Review wird neben individuellen Kommentaren zu bestimmten Code-Abschnitten (falls erforderlich) immer eine Checkliste (liegt als Text-Template vor) mit allgemeinen Guidelines überprüft und ausgefüllt im Kommentar für das Review eingefügt.
 * Kleine Änderungen und Anpassungen dürfen auch vom Reviewer durchgeführt werden, erfordern aber eine weitere Kontrolle durch den Ersteller des Pull Requests.
-
-* **TODO:** auch der Reviewer darf den Pull Request mergen, wenn kein Änderungs-/Diskussionsbedarf nötig, um die Arbeit zu beschleunigen?
+* Auch der Reviewer darf den Pull Request mergen, wenn kein Änderungs-/Diskussionsbedarf nötig, um die Arbeit zu beschleunigen.
