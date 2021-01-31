@@ -39,3 +39,17 @@ Now routes also show the current user position at the beginning, which improves 
 * Beim Review wird neben individuellen Kommentaren zu bestimmten Code-Abschnitten (falls erforderlich) immer eine Checkliste (liegt als Text-Template vor) mit allgemeinen Guidelines überprüft und ausgefüllt im Kommentar für das Review eingefügt.
 * Kleine Änderungen und Anpassungen dürfen auch vom Reviewer durchgeführt werden, erfordern aber eine weitere Kontrolle durch den Ersteller des Pull Requests.
 * Auch der Reviewer darf den Pull Request mergen, wenn kein Änderungs-/Diskussionsbedarf nötig, um die Arbeit zu beschleunigen.
+
+# APK Release
+* Checkout `master`
+* Merge `develop` into `master` locally.
+* Create git tag with new version
+* Push master to origin
+
+Full workflow:
+```
+git checkout master
+git merge develop
+git tag -a 1.0 -m "version 1"
+git push origin master --tags
+```
