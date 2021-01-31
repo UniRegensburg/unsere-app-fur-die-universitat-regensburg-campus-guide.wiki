@@ -6,7 +6,7 @@
    
   Diese sind auf Englisch zu verfassen.
 
-* Der Android-Code wird in Kotlin geschrieben. Die Einhaltung von allgemeinen [Kotlin Coding Conventions](https://kotlinlang.org/docs/reference/coding-conventions.html) sowie des [Kotlin Style Guides für Android](https://developer.android.com/kotlin/style-guide) wird mithilfe von [Detekt](https://github.com/detekt/detekt) und [Ktlint](https://github.com/JLLeitschuh/ktlint-gradle) überprüft (sowohl lokal als auch im Repository).
+* Der Android-Code wird in Kotlin geschrieben. Die Einhaltung von allgemeinen [Kotlin Coding Conventions](https://kotlinlang.org/docs/reference/coding-conventions.html) sowie des [Kotlin Style Guides für Android](https://developer.android.com/kotlin/style-guide) wird mithilfe von [Detekt](https://github.com/detekt/detekt) überprüft (sowohl lokal als auch im Repository).
 * Sobald man mit der Bearbeitung eines neuen Issues beginnt, weist man sich im Issue-Tracker dem entsprechenden Issue zu, damit klar ersichtlich ist, wer gerade woran arbeitet.
 
 # Commit Messages
@@ -31,7 +31,7 @@ Now routes also show the current user position at the beginning, which improves 
 - Um versehentliches Mergen in den Master zu verhindern, wurde der Develop-Branch als Default-Branch eingestellt.
 - Das Repository ist in Master- und Develop-Branch sowie Feature-Branches aufgeteilt. Jedes Issue wird von einem Projektmitglied in einem separaten Feature-Branch bearbeitet und nach Fertigstellung der Arbeit und über einen Pull Request in den Develop-Branch zurückgemerged.
 - Benennung der Feature-Branches erfolgt im _Kebab-Case_:     
-#IssueNumber-name-of-feature, z.B. #2-Integrate-And-Setup-Firebase
+feature/#IssueNumber-name-of-feature, z.B. feature/#2-Integrate-And-Setup-Firebase
 
 # Review - Strategie
 * Bei jedem Pull Request wird ein (geeignetes) Teammitglied als Reviewer zugewiesen, der den Code auf Einhaltung der allgemeinen Guidelines sowie auf logische Fehler nochmal überprüft.
