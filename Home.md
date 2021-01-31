@@ -50,6 +50,6 @@ Full workflow:
 ```
 git checkout master
 git merge develop
-git tag -a 1.0 -m "version 1"
+git tag -a 1.0.0 -m "version 1"
 git push origin master --tags
 ```
