@@ -53,3 +53,36 @@ git merge develop
 git tag -a v1.0.0 -m "version 1"
 git push origin master --tags
 ```
+
+# Firebase Functions
+
+## Getting Started
+Um Firebase Functions zu entwickeln und zu deploy, benötigt man das firebase-tools package:
+
+```
+npm install -g firebase-tools
+```
+
+Firebase Authentifizierung:
+
+```
+firebase login
+```
+
+Im Projektordner befindet sich das Verzeichnis `functions`. Darin befinden sich die functions (geschrieben in `Javascript`), lint und dependency dateien und die installierten node modules. Node Modules auf keinen Fall in git pushen.
+
+Um die node modules lokal zu installieren, führt man `npm install` im `functions` directory aus.
+
+## Functions deployen
+Functions müssen in der `index.js` definiert werden.
+Um die Functions zu deployen, muss folgender Befehl im `functions` directory ausgeführt werden:
+
+```
+//Alle functions deployen
+firebase deploy --only functions
+
+//Spezifische functions (Beispiel: doSmth) deployen
+firebase deploy --only functions:doSmth
+
+```
+Lint Errors werden automatisch abgefangen und in der console ausgegeben. Weitere Fehler, die beim Ausführen der Funktionen entstehen, können in den Logs in der Firebase Console ausgelesen werden.
